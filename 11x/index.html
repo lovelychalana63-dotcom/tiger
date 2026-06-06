@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tigerexch – India’s Trusted Tiger Exchange Betting Platform</title>
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP TELEPHONE BAR (Matches tigerexch.ing top bar) -->
+    <div class="top-bar-announce">
+        <div class="announce-container">
+            <span class="announce-text"><i class="fa-solid fa-bell text-gold"></i> Welcome to official TigerExch 247. Get your Cricket & Casino ID instantly!</span>
+            <div class="announce-links">
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20support%20chat." target="_blank"><i class="fa-brands fa-whatsapp text-whatsapp"></i> 24/7 Active Helpline</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo brand-logo">
+                <img src="assets/ref_logo.png" alt="Tiger Exch Logo" class="header-logo-img">
+                TIGER<span>EXCH</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#games-grid" class="nav-link"><i class="fa-solid fa-gamepad"></i> Casino & Sports</a>
+                <a href="#trust-section" class="nav-link"><i class="fa-solid fa-shield-halved"></i> Trust Certification</a>
+                <a href="#faq-section" class="nav-link"><i class="fa-solid fa-circle-question"></i> Help FAQ</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20Login%20to%20my%20ID." target="_blank" class="header-login-btn">
+                    Login
+                </a>
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20Signup%20and%20get%20a%20new%20ID." target="_blank" class="whatsapp-header-btn">
+                    Signup
+                </a>
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20get%20ID%20now." target="_blank" class="header-wa-button">
+                    <i class="fa-brands fa-whatsapp"></i> Whatsapp Us Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        
+        <!-- Hero Banner Showcase (Matches tigerexch.ing big landing image layout) -->
+        <section class="landing-banner-sec">
+            <div class="banner-overlay-wrap">
+                <div class="banner-left-content">
+                    <div class="verification-badge"><i class="fa-solid fa-circle-check text-green"></i> 100% Trusted Bookmaker Platform</div>
+                    <h1>India's Trusted <br><span class="text-gradient">Tiger Exchange</span></h1>
+                    <p class="banner-sub">Join Tigerexch & Tigerexch 247. Enjoy secure sports bets, live casino games & lightning-fast withdrawals.</p>
+                    
+                    <div class="action-btn-row">
+                        <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20Get%20ID%20and%20Play." target="_blank" class="btn-hero-wa">
+                            <i class="fa-brands fa-whatsapp"></i> Click to Get WhatsApp ID
+                        </a>
+                        <a href="#games-grid" class="btn-hero-explore">
+                            Explore Games Lobby <i class="fa-solid fa-arrow-down-long"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="bullets-advantages">
+                        <span><i class="fa-solid fa-circle-play text-gold"></i> Minimum Deposit ₹100</span>
+                        <span><i class="fa-solid fa-money-bill-transfer text-gold"></i> 15 Min Payout Clear</span>
+                        <span><i class="fa-solid fa-headset text-gold"></i> 24/7 Support Desk</span>
+                    </div>
+                </div>
+                <div class="banner-right-media">
+                    <div class="hero-live-widget">
+                        <div class="widget-badge">
+                            <span class="widget-live-pulse"></span> Live Match Market
+                        </div>
+                        <div class="widget-title">ICC Men's T20 World Cup</div>
+                        <div class="widget-subtitle">Active Live betting Odds exchange ticket</div>
+                        
+                        <div class="widget-match-box">
+                            <div class="widget-teams" style="margin-bottom: 8px;">
+                                <span class="widget-team">🇮🇳 India</span>
+                                <span class="widget-odds-lbl text-green" style="font-weight: 800;" id="hero-ind-runs">184/4 (17.2)</span>
+                            </div>
+                            <div class="widget-teams">
+                                <span class="widget-team">🇦🇺 Australia</span>
+                                <span class="widget-odds-lbl text-secondary" style="font-size: 13px;">Yet to Bat</span>
+                            </div>
+                        </div>
+
+                        <div class="widget-stake-label" style="font-size: 12px; font-weight: 700; color: #fff; margin-bottom: 8px;">Select Match Outcome</div>
+                        <div class="widget-odds-row" style="margin-bottom: 20px;">
+                            <button class="widget-odds-btn active" id="hero-odds-ind" onclick="selectHeroTeam('India', 1.65)">
+                                <span class="odds-lbl">IND to Win</span>
+                                <span class="odds-val" id="hero-val-ind">1.65</span>
+                            </button>
+                            <button class="widget-odds-btn" id="hero-odds-aus" onclick="selectHeroTeam('Australia', 2.25)">
+                                <span class="odds-lbl">AUS to Win</span>
+                                <span class="odds-val" id="hero-val-aus">2.25</span>
+                            </button>
+                        </div>
+
+                        <div class="widget-stake-selector">
+                            <span class="widget-stake-label">Stake Amount (Coins)</span>
+                            <div class="widget-chips">
+                                <div class="widget-chip active" onclick="selectHeroStake(1000, this)">1K</div>
+                                <div class="widget-chip" onclick="selectHeroStake(5000, this)">5K</div>
+                                <div class="widget-chip" onclick="selectHeroStake(10000, this)">10K</div>
+                                <div class="widget-chip" onclick="selectHeroStake(25000, this)">25K</div>
+                            </div>
+                        </div>
+
+                        <div class="widget-cta" style="margin-top: 15px;">
+                            <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20place%20bet%20on%20T20%20Match." target="_blank" class="widget-cta-btn" id="hero-whatsapp-btn">
+                                <i class="fa-brands fa-whatsapp"></i> PLACE WAGER (WHATSAPP)
+                            </a>
+                            <div class="widget-live-counter">
+                                <span class="widget-live-pulse"></span> <span id="hero-active-users">4,821</span> players active now
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Winners Ticker Bar -->
+        <section class="ticker-section">
+            <div class="ticker-header">
+                <span class="ticker-dot"></span> Live Wins
+            </div>
+            <div class="ticker-wrap">
+                <div class="ticker-content" id="live-wins-ticker">
+                    <!-- Dynamic entries will be inserted by JavaScript -->
+                    <div class="ticker-item"><i class="fa-solid fa-trophy text-gold"></i> Amit S. won <span>₹2,400</span> on Teen Patti Pro</div>
+                    <div class="ticker-item"><i class="fa-solid fa-trophy text-gold"></i> Preeti K. won <span>₹550</span> on Ludo Multiplayer</div>
+                    <div class="ticker-item"><i class="fa-solid fa-trophy text-gold"></i> Rohan D. won <span>₹12,800</span> on Cricket Arena</div>
+                    <div class="ticker-item"><i class="fa-solid fa-trophy text-gold"></i> Vikrant G. won <span>₹900</span> on Color Forecast</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section Grid (Directly maps to the game banner layout of tigerexch.ing) -->
+        <section class="games-section" id="games-grid">
+            <div class="section-title">
+                <h2>Our Premium <span class="text-gradient">Gaming Categories</span></h2>
+                <p>Click on any card to get your WhatsApp Betting ID or try the Free Interactive Demo!</p>
+            </div>
+
+            <!-- Categories bar -->
+            <div class="lobby-categories">
+                <button class="category-tab active" onclick="filterCategory('all')"><i class="fa-solid fa-border-all"></i> All Categories</button>
+                <button class="category-tab" onclick="filterCategory('sports')"><i class="fa-solid fa-baseball-bat-ball"></i> Sports Exchange</button>
+                <button class="category-tab" onclick="filterCategory('casino')"><i class="fa-solid fa-dice-six"></i> Live Casino</button>
+            </div>
+
+            <div class="games-grid">
+                <!-- Game Card 1: Blackjack (using 27.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('casino', 'Blackjack Pro')">
+                    <span class="game-badge badge-red">HOT</span>
+                    <div class="game-image">
+                        <img src="assets/game_27.png" alt="Blackjack Pro">
+                    </div>
+                    <div class="game-details">
+                        <h3>Blackjack Pro</h3>
+                        <p>Bet on classic blackjack tables with real-time dealers and verified fair card shufflers.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Live Casino</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 2: Poker Live (using 26.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('teenpatti', 'Poker Live')">
+                    <span class="game-badge badge-gold">VIP</span>
+                    <div class="game-image">
+                        <img src="assets/game_26.png" alt="Poker Live">
+                    </div>
+                    <div class="game-details">
+                        <h3>Poker Live</h3>
+                        <p>Enjoy Texas Hold'em and high-stakes poker matches. Compete against global players.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Live Casino</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 3: Craps Dice (using 25.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('ludo', 'Craps Dice')">
+                    <span class="game-badge badge-blue">CLASSIC</span>
+                    <div class="game-image">
+                        <img src="assets/game_25.png" alt="Craps Dice">
+                    </div>
+                    <div class="game-details">
+                        <h3>Craps Dice</h3>
+                        <p>Roll the craps dice and place stakes on winning numbers in this classic casino game.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Casino Game</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 4: Caesars Casino Slots (using 24.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('casino', 'Caesars Casino Slots')">
+                    <span class="game-badge badge-red">HOT</span>
+                    <div class="game-image">
+                        <img src="assets/game_24.png" alt="Caesars Casino Slots">
+                    </div>
+                    <div class="game-details">
+                        <h3>Caesars Casino Slots</h3>
+                        <p>Spin slots modeled after top Las Vegas luxury casinos. High return percentage.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Live Slots</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 5: Baccarat Pro (using 23.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('teenpatti', 'Baccarat Pro')">
+                    <span class="game-badge badge-purple">FAST</span>
+                    <div class="game-image">
+                        <img src="assets/game_23.png" alt="Baccarat Pro">
+                    </div>
+                    <div class="game-details">
+                        <h3>Baccarat Pro</h3>
+                        <p>Predict whether Player, Banker, or Tie wins in this fast casino card forecasting.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Live Casino</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 6: Roulette Wheel (using 22.png) -->
+                <div class="game-card" data-category="casino" onclick="openActionChooser('color', 'Roulette Wheel')">
+                    <span class="game-badge badge-gold">POPULAR</span>
+                    <div class="game-image">
+                        <img src="assets/game_22.png" alt="Roulette Wheel">
+                    </div>
+                    <div class="game-details">
+                        <h3>Roulette Wheel</h3>
+                        <p>Place stakes on red/black or numbers, watch the wheel spin and win high payouts.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Casino Wheel</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 7: Sports Betting Exchange (using 21.png) -->
+                <div class="game-card" data-category="sports" onclick="openActionChooser('cricket', 'Sports Betting Exchange')">
+                    <span class="game-badge badge-green">LIVE</span>
+                    <div class="game-image">
+                        <img src="assets/game_21.png" alt="Sports Betting Exchange">
+                    </div>
+                    <div class="game-details">
+                        <h3>Sports Betting Exchange</h3>
+                        <p>Back or lay sports markets. Complete coverage of IPL cricket matches, tennis, and football.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-bolt text-gold"></i> Sports Match</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Card 8: Cricket Live Exchange (using cricket.png) -->
+                <div class="game-card" data-category="sports" onclick="openActionChooser('cricket', 'Cricket Live Exchange')">
+                    <span class="game-badge badge-gold">POPULAR</span>
+                    <div class="game-image">
+                        <img src="assets/cricket.png" alt="Cricket Live Exchange">
+                    </div>
+                    <div class="game-details">
+                        <h3>Cricket Live Exchange</h3>
+                        <p>Play live cricket leagues, IPL, and international games with instant bets and secure withdrawals.</p>
+                        <div class="card-footer-new">
+                            <span class="payout-indicator"><i class="fa-solid fa-baseball-bat-ball text-gold"></i> Cricket Live</span>
+                            <span class="wa-action-badge"><i class="fa-brands fa-whatsapp text-whatsapp"></i> Get ID</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Exchange Play Lobby Preview -->
+        <section class="exchange-lobby-preview" id="lobby-preview">
+            <div class="section-title">
+                <h2>Tiger Exch <span class="text-gradient">Live Play Lobby Preview</span></h2>
+                <p>Interactive preview of our real-time betting exchange platform. Click any odds button to open the bet slip!</p>
+            </div>
+            
+            <div class="lobby-wrapper">
+                <!-- Lobby Header -->
+                <div class="lobby-header-bar">
+                    <div class="lobby-logo">
+                        <img src="assets/ref_logo.png" alt="TigerExch Logo">
+                        <span style="letter-spacing: 0.5px; font-weight:800; font-size:14px;">EXCHANGE LOBBY</span>
+                    </div>
+                    <div class="lobby-user-meta">
+                        <div class="lobby-balance-item">User: <span class="text-gold-lobby">demo_player123</span></div>
+                        <div class="lobby-balance-item">Wallet: <span class="text-gold-lobby">₹50,000.00</span></div>
+                        <div class="lobby-balance-item">Exposure: <span class="text-red-lobby">₹0.00</span></div>
+                    </div>
+                </div>
+
+                <!-- Lobby Body Layout -->
+                <div class="lobby-content-layout">
+                    <!-- Sidebar Navigation -->
+                    <div class="lobby-sidebar-nav">
+                        <button class="lobby-side-link active" onclick="switchLobbyTab('sports', this)">
+                            <i class="fa-solid fa-baseball-bat-ball"></i> Sports Exchange
+                        </button>
+                        <button class="lobby-side-link" onclick="switchLobbyTab('casino', this)">
+                            <i class="fa-solid fa-dice-six"></i> Live Casino
+                        </button>
+                    </div>
+
+                    <!-- Main Panel -->
+                    <div class="lobby-main-panel">
+                        <!-- Sports Section -->
+                        <div class="lobby-tab-content" id="lobby-sports-content">
+                            <h3 class="lobby-section-title"><i class="fa-solid fa-circle-play text-red" style="color:#ff4c4c;"></i> Live Sports Markets</h3>
+                            
+                            <div class="lobby-market-list">
+                                <!-- Match 1 -->
+                                <div class="lobby-market-card">
+                                    <div class="lobby-match-details">
+                                        <span class="lobby-match-meta">ICC T20 World Cup - LIVE</span>
+                                        <h4 class="lobby-match-title" style="font-size:15px; margin: 5px 0;">India vs Australia</h4>
+                                        <span class="lobby-match-status" style="font-size:12px; font-weight: 700;">
+                                            <span class="widget-live-pulse" style="display:inline-block; margin-right:4px;"></span> IND: <span id="lobby-ind-score">184/4 (17.2)</span>
+                                        </span>
+                                    </div>
+                                    <div class="lobby-odds-box-group">
+                                        <button class="lobby-odds-button back" onclick="openLobbyBet('India (IND)', 'Back', 1.65, 'India vs Australia')">
+                                            1.65
+                                            <span>Back</span>
+                                        </button>
+                                        <button class="lobby-odds-button lay" onclick="openLobbyBet('India (IND)', 'Lay', 1.66, 'India vs Australia')">
+                                            1.66
+                                            <span>Lay</span>
+                                        </button>
+                                    </div>
+                                    <div class="lobby-odds-box-group">
+                                        <button class="lobby-odds-button back" onclick="openLobbyBet('Australia (AUS)', 'Back', 2.24, 'India vs Australia')">
+                                            2.24
+                                            <span>Back</span>
+                                        </button>
+                                        <button class="lobby-odds-button lay" onclick="openLobbyBet('Australia (AUS)', 'Lay', 2.26, 'India vs Australia')">
+                                            2.26
+                                            <span>Lay</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Match 2 -->
+                                <div class="lobby-market-card">
+                                    <div class="lobby-match-details">
+                                        <span class="lobby-match-meta">International ODI - LIVE</span>
+                                        <h4 class="lobby-match-title" style="font-size:15px; margin: 5px 0;">England vs New Zealand</h4>
+                                        <span class="lobby-match-status" style="font-size:12px; font-weight: 700;">
+                                            <span class="widget-live-pulse" style="display:inline-block; margin-right:4px;"></span> ENG: <span id="lobby-eng-score">42/1 (6.4)</span>
+                                        </span>
+                                    </div>
+                                    <div class="lobby-odds-box-group">
+                                        <button class="lobby-odds-button back" onclick="openLobbyBet('England (ENG)', 'Back', 1.90, 'England vs New Zealand')">
+                                            1.90
+                                            <span>Back</span>
+                                        </button>
+                                        <button class="lobby-odds-button lay" onclick="openLobbyBet('England (ENG)', 'Lay', 1.91, 'England vs New Zealand')">
+                                            1.91
+                                            <span>Lay</span>
+                                        </button>
+                                    </div>
+                                    <div class="lobby-odds-box-group">
+                                        <button class="lobby-odds-button back" onclick="openLobbyBet('New Zealand (NZ)', 'Back', 2.00, 'England vs New Zealand')">
+                                            2.00
+                                            <span>Back</span>
+                                        </button>
+                                        <button class="lobby-odds-button lay" onclick="openLobbyBet('New Zealand (NZ)', 'Lay', 2.02, 'England vs New Zealand')">
+                                            2.02
+                                            <span>Lay</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Casino Section -->
+                        <div class="lobby-tab-content" id="lobby-casino-content" style="display: none;">
+                            <h3 class="lobby-section-title"><i class="fa-solid fa-spade text-gold"></i> Premium Casino Tables</h3>
+                            
+                            <div class="lobby-casino-grid">
+                                <!-- Card 1 -->
+                                <div class="lobby-casino-card" onclick="openActionChooser('teenpatti', 'Teen Patti Pro')">
+                                    <div class="lobby-casino-img">
+                                        <img src="assets/teen_patti.png" alt="Teen Patti Gold">
+                                        <span class="lobby-casino-badge">Live Dealers</span>
+                                    </div>
+                                    <div class="lobby-casino-info">
+                                        <h4 style="margin: 0 0 4px 0;">Teen Patti Live Lobby</h4>
+                                        <p style="margin: 0; font-size:11px;">Active Players: 1,420</p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="lobby-casino-card" onclick="openActionChooser('casino', 'Tiger Slots')">
+                                    <div class="lobby-casino-img">
+                                        <img src="assets/casino.png" alt="Tiger Slots">
+                                        <span class="lobby-casino-badge" style="background:#f5c518;">High Wins</span>
+                                    </div>
+                                    <div class="lobby-casino-info">
+                                        <h4 style="margin: 0 0 4px 0;">Royal Slot Exchange</h4>
+                                        <p style="margin: 0; font-size:11px;">Active Players: 3,892</p>
+                                    </div>
+                                </div>
+
+                                <!-- Card 3 -->
+                                <div class="lobby-casino-card" onclick="openActionChooser('ludo', 'Ludo Arena')">
+                                    <div class="lobby-casino-img">
+                                        <img src="assets/ludo.png" alt="Ludo Match">
+                                        <span class="lobby-casino-badge" style="background:#2979ff; color:#fff;">Classic</span>
+                                    </div>
+                                    <div class="lobby-casino-info">
+                                        <h4 style="margin: 0 0 4px 0;">Neon Ludo Challenge</h4>
+                                        <p style="margin: 0; font-size:11px;">Active Players: 890</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bet Slip pop-up drawer -->
+                        <div class="lobby-betslip" id="lobby-betslip-panel">
+                            <div class="slip-bet-info">
+                                <span class="slip-match-title" id="slip-match-name" style="font-size:11px; text-transform:uppercase;">India vs Australia</span>
+                                <div class="slip-selection" style="font-size:14px; font-weight:800; color:#fff; margin-top:4px;">
+                                    Select: <span id="slip-selection-name">India</span> 
+                                    <span class="text-gold" id="slip-bet-type" style="margin-left: 8px; font-weight:800;">[BACK]</span>
+                                </div>
+                            </div>
+                            <div class="slip-bet-controls">
+                                <div class="slip-input-box">
+                                    <label>Live Odds</label>
+                                    <input type="text" id="slip-odds-val" value="1.65" readonly style="background:rgba(255,255,255,0.02); border-color: rgba(255,255,255,0.1); color: var(--gold);">
+                                </div>
+                                <div class="slip-input-box">
+                                    <label>Stake Coins</label>
+                                    <input type="number" id="slip-stake-input" value="1000" min="100" step="100" oninput="calcLobbyPayout()" style="background:#101015; border: 1px solid var(--border-color); color:#fff; font-weight:700; width:90px; padding: 8px;">
+                                </div>
+                                <div class="slip-input-box" style="margin-right:15px;">
+                                    <label style="color: var(--green);">Est. Payout</label>
+                                    <span class="text-green" id="slip-est-return" style="font-weight: 800; font-size: 14.5px; padding-top: 6px; display:block;">₹1,650.00</span>
+                                </div>
+                                <button class="slip-place-btn" onclick="submitLobbyBet()">
+                                    PLACE BET <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                                <button class="slip-close-btn" onclick="closeLobbyBet()" style="padding-left:10px;"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gameplay & Winning Screenshots Tour -->
+        <section class="gameplay-tour-section" id="gameplay-tour">
+            <div class="section-title">
+                <h2>Experience In-Play <span class="text-gradient">Real Action</span></h2>
+                <p>Browse through screenshots of the live gameplay on Tiger Exch. Switch tabs to see different rooms!</p>
+            </div>
+            
+            <div class="tour-grid">
+                <!-- Tabs column -->
+                <div class="tour-tabs">
+                    <button class="tour-tab-btn active" onclick="switchTourTab(0, this)">
+                        <div class="tour-icon-wrap"><i class="fa-solid fa-heart"></i></div>
+                        <div class="tour-tab-text">
+                            <h3>1. Live Casino Dealers Screen</h3>
+                            <p>Beautiful live card game tables including Teen Patti, Poker, and Baccarat with HD streams.</p>
+                        </div>
+                    </button>
+                    
+                    <button class="tour-tab-btn" onclick="switchTourTab(1, this)">
+                        <div class="tour-icon-wrap"><i class="fa-solid fa-slot-machine"></i></div>
+                        <div class="tour-tab-text">
+                            <h3>2. Royal Slots Winning Screen</h3>
+                            <p>Jackpot slots matching 777 reels with golden coins animation and big victory multipliers.</p>
+                        </div>
+                    </button>
+                </div>
+                
+                <!-- Mockup column -->
+                <div class="tour-mockup-frame">
+                    <div class="device-container">
+                        <div class="device-screen">
+                            <img src="assets/teen_patti.png" alt="Casino Dealers Screen" class="device-screen-img active" id="tour-img-0">
+                            <img src="assets/casino.png" alt="Slots Winning Screen" class="device-screen-img" id="tour-img-1">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Spotlight Section -->
+        <section class="trust-spotlight" id="trust-section">
+            <div class="trust-container">
+                <div class="trust-image-box">
+                    <img src="assets/trust_badge.png" alt="Tiger Exch Trust Certificate" class="trust-banner-img">
+                </div>
+                <div class="trust-details-box">
+                    <h2>India’s Most Trusted <span class="text-gradient">Betting Book</span></h2>
+                    <p class="trust-tagline">Client satisfaction is our primary priority. Play on 100% verified book.</p>
+                    
+                    <ul class="trust-bullets">
+                        <li>
+                            <div class="icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4>100% Secure Deposits & Payouts</h4>
+                                <p>Transactions processed via verified UPI handles, GPay, PhonePe, Paytm, and Net Banking.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-wrap"><i class="fa-solid fa-gauge-high"></i></div>
+                            <div>
+                                <h4>15-Minute Withdrawal Guarantee</h4>
+                                <p>No lock-in periods. Withdraw your winnings directly to your bank account within 15 minutes.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-wrap"><i class="fa-brands fa-whatsapp text-whatsapp"></i></div>
+                            <div>
+                                <h4>24/7 Dedicated Support Hotline</h4>
+                                <p>Our agents are live on WhatsApp to resolve your queries, deposit coins, or clear cashouts.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20connect%20with%20an%20agent." target="_blank" class="whatsapp-action-link">
+                        Connect with Live Agent on WhatsApp <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payout Proof Showcase Section -->
+        <section class="payout-proof-section">
+            <div class="section-title">
+                <h2>Verified <span class="text-gradient">Withdrawal Success</span> Proofs</h2>
+                <p>Real transaction receipts. Clear evidence of our 100% payout track record.</p>
+            </div>
+            
+            <div class="payout-grid">
+                <div class="payout-image-box">
+                    <img src="assets/payout_proofs.png" alt="Tiger Exch Withdrawal Success Proofs" class="proof-img">
+                </div>
+                
+                <div class="live-payouts-box">
+                    <h3>Recent Success Logs (Live Ticker)</h3>
+                    <div class="payout-list" id="payout-logs-list">
+                        <!-- Dynamic list of withdrawals from JS -->
+                        <div class="payout-log-item">
+                            <span class="payout-status-badge"><i class="fa-solid fa-circle-check text-green"></i> Completed</span>
+                            <span class="payout-user">Karan S. (Mumbai)</span>
+                            <span class="payout-amount text-gold">₹35,000.00</span>
+                            <span class="payout-method"><i class="fa-solid fa-shield-halved"></i> UPI</span>
+                        </div>
+                        <div class="payout-log-item">
+                            <span class="payout-status-badge"><i class="fa-solid fa-circle-check text-green"></i> Completed</span>
+                            <span class="payout-user">Adesh P. (Lucknow)</span>
+                            <span class="payout-amount text-gold">₹12,500.00</span>
+                            <span class="payout-method"><i class="fa-solid fa-bank"></i> IMPS</span>
+                        </div>
+                        <div class="payout-log-item">
+                            <span class="payout-status-badge"><i class="fa-solid fa-circle-check text-green"></i> Completed</span>
+                            <span class="payout-user">Deepika K. (Delhi)</span>
+                            <span class="payout-amount text-gold">₹7,800.00</span>
+                            <span class="payout-method"><i class="fa-solid fa-shield-halved"></i> UPI</span>
+                        </div>
+                        <div class="payout-log-item">
+                            <span class="payout-status-badge"><i class="fa-solid fa-circle-check text-green"></i> Completed</span>
+                            <span class="payout-user">Rajat V. (Pune)</span>
+                            <span class="payout-amount text-gold">₹48,000.00</span>
+                            <span class="payout-method"><i class="fa-solid fa-bank"></i> IMPS</span>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20withdraw%20my%20winning%20coins." target="_blank" class="payout-cta-btn">
+                        <i class="fa-solid fa-circle-dollar-to-slot"></i> Instant Cashout Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About TigerExch Informative Block (from tigerexch.ing reference copy) -->
+        <section class="about-section" id="about-section">
+            <div class="about-container">
+                <h2>India's Leading Betting Exchange: <span class="text-gradient">Tiger Exch 247</span></h2>
+                <div class="about-text-content">
+                    <p>Tiger Exch (also known as TigerExch 247) has established itself as India's most trusted online bookmaker platform. We bridge the gap between sports fans and betting markets by providing a seamless, secure, and lightning-fast betting experience.</p>
+                    <p>Whether you're looking to back your favorite team in the IPL, place live stakes on tennis and football, or challenge real dealers in Live Casino slots and card games like Teen Patti and Blackjack, Tiger Exchange has you covered. With a simple login ID created via WhatsApp, players can instantly deposit and request cashouts directly in local Indian payment channels.</p>
+                </div>
+                <div class="about-stats-grid">
+                    <div class="stat-card">
+                        <h3>10 Lakh+</h3>
+                        <p>Active Registered Users</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>15 Min</h3>
+                        <p>Avg Withdrawal Payout Time</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>24/7</h3>
+                        <p>WhatsApp Help Center Support</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Verified Secure Play & Payouts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section Accordion (from tigerexch.ing reference schema) -->
+        <section class="faq-section" id="faq-section">
+            <div class="section-title">
+                <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
+                <p>Everything you need to know about starting your journey on Tiger Exch.</p>
+            </div>
+            
+            <div class="faq-accordion-wrap">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>What is Tigerexch, Tiger Exchange website?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tigerexch is India’s leading online betting platform offering sports betting and live casino games on Tigerexch 247.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>How to get a Tigerexch Registration?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can register on Tigerexch 247 by completing quick KYC verification to receive your Tigerexch ID instantly.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Is the Tigerexch 247 app available?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, the Tigerexch 247 app is available for Android and iOS, offering full sports betting and casino access on the Tiger Exchange app.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Does Tiger Exchange offer IPL betting?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, Tiger Exchange IPL betting offers complete IPL coverage with live odds and real-time updates on TigerExch live.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>What is the TigerExch login process?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>To log in, use your Tigerexch 247 ID and password on the Tigerexch official website with OTP verification for secure access.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Is TigerExch 247 withdrawal instant?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, TigerExch 247 processes withdrawals within minutes through UPI and bank transfer options.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>What games are available on the TigerExch live casino?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tigerexch live casino offers Roulette, Teen Patti, Poker, Baccarat, Blackjack, and Aviator games with live dealers.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 8 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>How is TigerExch Club different?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>TigerExch Club members enjoy VIP bonuses, priority customer support, and access to exclusive tournaments.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 9 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Is Tiger Exchange cricket betting legal?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tiger Exchange cricket betting operates legally for Indian users under international licensing standards.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 10 -->
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>What customer support is available on Tigerexch 247?</h4>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tigerexch 247 offers 24/7 customer support through live chat, email, and WhatsApp assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Reviews Section -->
+        <section class="reviews-section" id="reviews-section">
+            <div class="section-title">
+                <h2>Our Client <span class="text-gradient">Satisfactions & Reviews</span></h2>
+                <p>Read what our loyal players say about our service.</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Karan Singh</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Mumbai, MH</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Got my withdrawal of ₹45,000 in just 10 minutes directly on UPI! Tiger Exch team has the fastest customer support I have ever experienced. Full trust."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Rahul Sharma</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> New Delhi, DL</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"The game lobbies are fantastic. Min deposit is only ₹100 which makes it accessible for everyone. Cricket odds are also much better than other boards."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Sunita Verma</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Indore, MP</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Live WhatsApp support is highly responsive. The Color Forecast timer game is addictive and gives quick payouts. Double wins multiple times!"</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Aditya Sen</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Kolkata, WB</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Very reliable book. Playing here since last 6 months, never had a single issue with payment clearance. Withdrawals are always on time."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Amit Patel</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Ahmedabad, GJ</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Bhai genuine website hai. Maine ₹1,20,000 ka jackpot win kiya slot me aur within 15 minutes payout bank transfer me mil gaya. Sabse fast aur reliable exchange."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Priya Sharma</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Lucknow, UP</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"I tried the Teen Patti and Roulette demo before making my real account. Live support was so patient and verified my KYC instantly. Best platform for female players as well."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 7 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Manpreet Singh</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Amritsar, PB</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Best odds in Cricket IPL betting. Layout and margins are so transparent. Withdrawal process is completely automatic. Strongly recommended bookmaker!"</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 8 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Vikram Reddy</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Hyderabad, TS</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"TigerExch 247 withdrawal speed is incredible. Other platforms hold your funds for days, but here, the WhatsApp agent processes it instantly. Playing Ludo and sports here daily."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 9 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Rajesh Deshmukh</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Pune, MH</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"User interface matches the official Tiger Exchange portal. Very smooth on mobile devices. Minimum deposit limit of ₹100 is very friendly."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+
+                <!-- Review 10 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <span class="reviewer-name">Shalini Gupta</span>
+                            <span class="reviewer-loc"><i class="fa-solid fa-location-dot"></i> Jaipur, RJ</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">"Excellent customer service! WhatsApp support is active even at midnight. Payout logs are 100% verified. Very safe and secure platform."</p>
+                    <span class="verified-tag"><i class="fa-solid fa-circle-check text-green"></i> Verified Player</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Dynamic Winner Toast Container -->
+    <div class="toast-container-left" id="winner-toast-container"></div>
+
+    <!-- Interactive Floating Helpline Chat Widget -->
+    <div class="helpline-widget-container" id="helpline-widget">
+        <!-- Floating Button Trigger -->
+        <button class="helpline-trigger-btn" onclick="toggleHelplineChat(event)">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="helpline-pulse-ring"></span>
+            <span class="helpline-online-dot"></span>
+        </button>
+
+        <!-- Chat Window Box -->
+        <div class="helpline-chat-box" id="helpline-chat-box">
+            <div class="chat-box-header">
+                <div class="agent-avatar-wrap">
+                    <img src="assets/ref_logo.png" alt="TigerExch Support Logo" class="agent-avatar-img">
+                    <span class="online-status-dot"></span>
+                </div>
+                <div class="agent-info-wrap">
+                    <h4>Tiger Exch Support</h4>
+                    <p><span class="live-dot"></span> Active Helpline (Online)</p>
+                </div>
+                <button class="chat-close-btn" onclick="toggleHelplineChat(event)"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chat-box-body">
+                <div class="chat-message agent-msg">
+                    <p>Welcome to Tiger Exch official helpdesk! How can we assist you today?</p>
+                    <span class="chat-time">Just now</span>
+                </div>
+                
+                <div class="chat-quick-replies">
+                    <button class="quick-reply-btn" onclick="sendQuickReply('I want to create a new playing ID', event)">
+                        <i class="fa-solid fa-plus-circle text-gold" style="color: var(--gold);"></i> Get New Account ID
+                    </button>
+                    <button class="quick-reply-btn" onclick="sendQuickReply('I want to deposit coins', event)">
+                        <i class="fa-solid fa-circle-dollar-to-slot text-green" style="color: var(--green);"></i> Deposit Coins
+                    </button>
+                    <button class="quick-reply-btn" onclick="sendQuickReply('I want to request withdrawal', event)">
+                        <i class="fa-solid fa-money-bill-transfer text-red" style="color: #ff4c4c;"></i> Fast Withdrawal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo brand-logo">
+                    <img src="assets/ref_logo.png" alt="Tiger Exch Logo" class="footer-logo-img">
+                    TIGER<span>EXCH</span>
+                </a>
+                <p>Tiger Exch is India's most secure and trusted gaming portal. Play responsibly. 18+ only.</p>
+                <div class="social-icons">
+                    <a href="https://wa.me/917734086883" target="_blank"><i class="fa-brands fa-whatsapp text-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#games-grid">Featured Games</a></li>
+                    <li><a href="#trust-section">Trust & Licensing</a></li>
+                    <li><a href="https://wa.me/917734086883">WhatsApp Support</a></li>
+                    <li><a href="#">Privacy & Rules</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-secure">
+                <h4>Verified Secure Payments</h4>
+                <div class="payment-badges">
+                    <span class="badge-pay"><i class="fa-solid fa-shield-halved text-gold"></i> Instant UPI Pay</span>
+                    <span class="badge-pay"><i class="fa-solid fa-bank text-gold"></i> IMPS / Net Banking</span>
+                    <span class="badge-pay"><i class="fa-brands fa-whatsapp text-whatsapp"></i> WhatsApp Pay</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tiger Exch Bookmaker. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- ============================================== -->
+    <!-- INTERACTIVE ACTIONS OVERLAY (The "New Style") -->
+    <!-- ============================================== -->
+    <div class="modal-backdrop" id="modal-backdrop" onclick="closeAllModals()"></div>
+
+    <!-- The Action Chooser PopUp Dialog -->
+    <div class="action-chooser-modal" id="action-chooser">
+        <div class="chooser-header">
+            <h3 id="chooser-title">Choose Action</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="chooser-body">
+            <p class="chooser-desc">Get your account ID on WhatsApp to play with real coins, or test the game using our free interactive web simulator!</p>
+            
+            <div class="chooser-options">
+                <!-- Option 1: WhatsApp ID -->
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20want%20to%20get%20my%20ID%20for%20playing." target="_blank" class="choice-option-btn choice-whatsapp">
+                    <div class="choice-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="choice-meta">
+                        <h4>Get WhatsApp Betting ID <span>(Fastest)</span></h4>
+                        <p>Message agent, deposit funds, get login ID instantly.</p>
+                    </div>
+                </a>
+
+                <!-- Option 2: Live Demo Play -->
+                <button class="choice-option-btn choice-demo" onclick="triggerInteractiveDemo()">
+                    <div class="choice-icon"><i class="fa-solid fa-play"></i></div>
+                    <div class="choice-meta">
+                        <h4>Play Free Web Demo <span>(No ID Required)</span></h4>
+                        <p>Test the game features with mock coins simulator.</p>
+                    </div>
+                </button>
+
+                <!-- Option 3: Support Chat -->
+                <a href="https://wa.me/917734086883?text=Hello%20Tiger%20Exch,%20I%20have%20a%20support%20query." target="_blank" class="choice-option-btn choice-support">
+                    <div class="choice-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div class="choice-meta">
+                        <h4>Direct 24/7 Helpline</h4>
+                        <p>Ask a support question or check active payouts status.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ============================================== -->
+    <!-- INTERACTIVE GAME PLAY MODALS -->
+    <!-- ============================================== -->
+
+    <!-- Modal 1: Casino Slot -->
+    <div class="game-modal" id="modal-casino">
+        <div class="modal-header">
+            <h3><i class="fa-solid fa-slot-machine text-gold"></i> Tiger Casino Slot</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-game-banner" style="margin-bottom: 15px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                <img src="assets/casino.png" alt="Casino Slot Visual" style="width: 100%; height: 160px; object-fit: cover; display: block;">
+            </div>
+            <p class="modal-desc">Place your bet and spin the slot wheels! Get 3 matching symbols to WIN!</p>
+            <div class="slot-machine">
+                <div class="slots-reel-container">
+                    <div class="slot-reel" id="reel-1">🎰</div>
+                    <div class="slot-reel" id="reel-2">🎰</div>
+                    <div class="slot-reel" id="reel-3">🎰</div>
+                </div>
+                <div class="slot-status" id="slot-status-msg">Click SPIN to start your fortune!</div>
+                
+                <div class="bet-controls">
+                    <div class="bet-input-group">
+                        <label>Bet Coins (₹)</label>
+                        <input type="number" id="casino-bet" value="100" min="10" step="10">
+                    </div>
+                    <button class="btn btn-primary spin-lever-btn" onclick="spinSlots()">SPIN <i class="fa-solid fa-arrows-spin"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Teen Patti -->
+    <div class="game-modal" id="modal-teenpatti">
+        <div class="modal-header">
+            <h3><i class="fa-solid fa-heart text-gold"></i> Teen Patti Pro</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-game-banner" style="margin-bottom: 15px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                <img src="assets/teen_patti.png" alt="Teen Patti Visual" style="width: 100%; height: 160px; object-fit: cover; display: block;">
+            </div>
+            <p class="modal-desc">Challenge the House. Highest 3-card hand wins. (Trail > Pure Sequence > Sequence > Color > Pair > High Card)</p>
+            <div class="card-table">
+                <!-- Dealer Hand -->
+                <div class="table-section">
+                    <h4>Dealer's Hand</h4>
+                    <div class="card-hand" id="dealer-hand">
+                        <div class="poker-card card-back">?</div>
+                        <div class="poker-card card-back">?</div>
+                        <div class="poker-card card-back">?</div>
+                    </div>
+                </div>
+
+                <!-- Match Info -->
+                <div class="table-info" id="patti-status">Place your bet and Deal!</div>
+
+                <!-- Player Hand -->
+                <div class="table-section">
+                    <h4>Your Hand</h4>
+                    <div class="card-hand" id="player-hand">
+                        <div class="poker-card card-back">?</div>
+                        <div class="poker-card card-back">?</div>
+                        <div class="poker-card card-back">?</div>
+                    </div>
+                </div>
+
+                <div class="bet-controls">
+                    <div class="bet-input-group">
+                        <label>Bet Coins (₹)</label>
+                        <input type="number" id="patti-bet" value="500" min="50" step="50">
+                    </div>
+                    <button class="btn btn-primary" onclick="dealTeenPatti()">DEAL CARDS <i class="fa-solid fa-cards"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Ludo -->
+    <div class="game-modal" id="modal-ludo">
+        <div class="modal-header">
+            <h3><i class="fa-solid fa-dice text-gold"></i> Ludo Dice Roller</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-game-banner" style="margin-bottom: 15px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                <img src="assets/ludo.png" alt="Ludo Visual" style="width: 100%; height: 160px; object-fit: cover; display: block;">
+            </div>
+            <p class="modal-desc">Roll the neon dice. Score consecutive points to multiplier your wins!</p>
+            <div class="ludo-arena">
+                <div class="ludo-track">
+                    <div class="track-node start active">START</div>
+                    <div class="track-node" id="node-1">1</div>
+                    <div class="track-node" id="node-2">2</div>
+                    <div class="track-node" id="node-3">3</div>
+                    <div class="track-node" id="node-4">4</div>
+                    <div class="track-node" id="node-5">5</div>
+                    <div class="track-node" id="node-6">6</div>
+                    <div class="track-node win">WINNER</div>
+                </div>
+                
+                <div class="dice-area">
+                    <div class="dice" id="ludo-dice" onclick="rollLudoDice()">⚀</div>
+                    <div class="dice-result" id="ludo-dice-msg">Tap the dice to roll!</div>
+                </div>
+
+                <div class="bet-controls">
+                    <div class="bet-input-group">
+                        <label>Entry Fee (Coins)</label>
+                        <input type="number" id="ludo-bet" value="200" min="20" step="20">
+                    </div>
+                    <button class="btn btn-primary" onclick="rollLudoDice()">ROLL DICE <i class="fa-solid fa-cube"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Cricket -->
+    <div class="game-modal" id="modal-cricket">
+        <div class="modal-header">
+            <h3><i class="fa-solid fa-baseball-bat-ball text-gold"></i> Tiger Match Center</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-game-banner" style="margin-bottom: 15px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                <img src="assets/cricket.png" alt="Cricket Live Match Visual" style="width: 100%; height: 160px; object-fit: cover; display: block;">
+            </div>
+            <div class="cricket-score-widget">
+                <div class="match-meta">ICC Men's T20 World Cup - LIVE</div>
+                <div class="teams-score">
+                    <div class="team-score-item">
+                        <span class="team-flag">🇮🇳</span> <span class="team-name">India</span>
+                        <span class="team-runs" id="ind-score">184/4 (17.2 Ov)</span>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="team-score-item">
+                        <span class="team-flag">🇦🇺</span> <span class="team-name">Australia</span>
+                        <span class="team-runs" id="aus-score">Yet to Bat</span>
+                    </div>
+                </div>
+                <div class="live-ticker" id="cricket-commentary">Virat Kohli hitting consecutive boundaries! Current Over: 4, 6, 1, 4, 1wd, 2.</div>
+            </div>
+
+            <div class="betting-odds-selector">
+                <h4>Place Your Bet</h4>
+                <div class="odds-row">
+                    <button class="odds-card" id="odds-ind" onclick="selectCricketTeam('India', 1.65)">
+                        <span class="label">India to Win</span>
+                        <span class="odds-val">1.65</span>
+                    </button>
+                    <button class="odds-card" id="odds-aus" onclick="selectCricketTeam('Australia', 2.25)">
+                        <span class="label">Australia to Win</span>
+                        <span class="odds-val">2.25</span>
+                    </button>
+                </div>
+
+                <div class="bet-details-form" id="cricket-form">
+                    <div class="selected-bet-info" id="selected-team-info">Select a outcome above to place your bet.</div>
+                    
+                    <div class="bet-controls" style="margin-top: 15px;">
+                        <div class="bet-input-group">
+                            <label>Stake Coins</label>
+                            <input type="number" id="cricket-bet" value="1000" min="100" step="100" oninput="calcCricketReturn()">
+                        </div>
+                        <div class="potential-return">
+                            <span class="label">Est. Return</span>
+                            <span class="val text-gold" id="cricket-est-payout">₹0.00</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-block" style="width:100%; margin-top: 15px;" onclick="placeCricketBet()">PLACE WAGER <i class="fa-solid fa-ticket"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: Color Prediction -->
+    <div class="game-modal" id="modal-color">
+        <div class="modal-header">
+            <h3><i class="fa-solid fa-circle-nodes text-gold"></i> Live Color Forecast (30s)</h3>
+            <button class="modal-close" onclick="closeAllModals()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="modal-game-banner" style="margin-bottom: 15px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+                <img src="assets/color_prediction.png" alt="Color Forecast Visual" style="width: 100%; height: 160px; object-fit: cover; display: block;">
+            </div>
+            <div class="prediction-timer-box">
+                <span class="timer-title">REMAINING TIME</span>
+                <span class="timer-countdown" id="color-countdown">00:24</span>
+            </div>
+
+            <div class="color-options-row">
+                <button class="color-btn btn-color-green" onclick="selectColorPrediction('Green')">GREEN <br><span>2x</span></button>
+                <button class="color-btn btn-color-violet" onclick="selectColorPrediction('Violet')">VIOLET <br><span>9x</span></button>
+                <button class="color-btn btn-color-red" onclick="selectColorPrediction('Red')">RED <br><span>2x</span></button>
+            </div>
+
+            <div class="prediction-form" style="margin-top: 20px;">
+                <div class="form-status" id="color-bet-status">Choose Red, Green, or Violet to start.</div>
+                
+                <div class="bet-controls" style="margin-top: 15px;">
+                    <div class="bet-input-group">
+                        <label>Bet Coins (₹)</label>
+                        <input type="number" id="color-bet" value="500" min="50" step="50">
+                    </div>
+                    <button class="btn btn-primary" onclick="placeColorBet()">CONFIRM PREDICTION <i class="fa-solid fa-check"></i></button>
+                </div>
+            </div>
+
+            <div class="past-trends-section" style="margin-top:20px;">
+                <h4>Past Trends (Latest Results)</h4>
+                <div class="trends-row" id="color-trends-history">
+                    <span class="trend-dot trend-green">G</span>
+                    <span class="trend-dot trend-red">R</span>
+                    <span class="trend-dot trend-red">R</span>
+                    <span class="trend-dot trend-green">G</span>
+                    <span class="trend-dot trend-violet">V</span>
+                    <span class="trend-dot trend-green">G</span>
+                    <span class="trend-dot trend-red">R</span>
+                    <span class="trend-dot trend-green">G</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
